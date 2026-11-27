@@ -1,4 +1,4 @@
-{ 
+{
   "version": 1,
   "projects": [
     {
@@ -13,7 +13,8 @@
         "tr": {
           "details": "3–16 kişinin kendi cihazından katılabildiği, piksel temalı gizli kelime ve sosyal çıkarım oyunu."
         }
-      }
+      },
+      "image": "https://raw.githubusercontent.com/srnahmet/portfolio/refs/heads/codex/project-catalog/covers/kosto.svg"
     },
     {
       "id": "vampir-koylu",
@@ -25,7 +26,8 @@
         "tr": {
           "details": "QR kodla katılım ve gizli rollerle, moderatör gerektirmeden telefonlardan oynanan piksel temalı parti oyunu. GISM ve SPTLS ortak yapımı."
         }
-      }
+      },
+      "image": "https://raw.githubusercontent.com/srnahmet/portfolio/refs/heads/codex/project-catalog/covers/vampir-koylu.svg"
     },
     {
       "id": 0,
