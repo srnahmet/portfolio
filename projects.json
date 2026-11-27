@@ -1,0 +1,568 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "id": "kosto",
+      "name": "Kösto",
+      "tag": "GitHub",
+      "details": "A pixel-art hidden-word and social deduction game for 3–16 players, each joining from their own device.",
+      "link": "https://srnahmet.github.io/kosto/",
+      "githubUrl": "https://github.com/srnahmet/kosto",
+      "technology": "TypeScript",
+      "translations": {
+        "tr": {
+          "details": "3–16 kişinin kendi cihazından katılabildiği, piksel temalı gizli kelime ve sosyal çıkarım oyunu."
+        }
+      }
+    },
+    {
+      "id": "vampir-koylu",
+      "name": "Vampir Köylü",
+      "tag": "GitHub",
+      "details": "A pixel-art party game played on phones with QR-code joining and hidden roles, without a moderator. Co-created by GISM and SPTLS.",
+      "githubUrl": "https://github.com/srnahmet/vampir-koylu",
+      "translations": {
+        "tr": {
+          "details": "QR kodla katılım ve gizli rollerle, moderatör gerektirmeden telefonlardan oynanan piksel temalı parti oyunu. GISM ve SPTLS ortak yapımı."
+        }
+      }
+    },
+    {
+      "id": 0,
+      "link": "https://www.linkedin.com/products/piri1513-interactive-city-maps-app",
+      "category": "web application",
+      "name": "Kocaeli Metropolitan Municipality City Guide Web Application",
+      "tag": "GIS and WEB",
+      "image": "/portfolio/images/gallery/projects/rehber.png",
+      "projectInfo": {
+        "projectType": "Web Application",
+        "labels": [
+          "Front-End",
+          "DB Administrator",
+          "Back-End",
+          "Tester"
+        ]
+      },
+      "duration": "4+ years",
+      "details": "Interactive City Maps is a web-based smart map application. The application allows users to easily gather info they are looking for in Kocaeli city with the help of interactive digital maps. It features cutting edge Geographic Information Systems (GIS) technologies and was made available to the public.",
+      "myDescription": "In Phase 1, I handled database administration and software testing (using Selenium) for the development. In Phase 2, I was involved in back-end development, front-end development, database administration, and function development.",
+      "translations": {
+        "tr": {
+          "details": "Etkileşimli Kent Rehberi, Kocaeli’de aranan bilgilere dijital haritalar üzerinden kolayca erişmeyi sağlayan web tabanlı akıllı harita uygulamasıdır. Gelişmiş CBS teknolojilerini kullanır ve kamuya sunulmuştur.",
+          "myDescription": "İlk fazda veritabanı yönetimi ve Selenium ile yazılım testlerinde görev aldım. İkinci fazda arka yüz, ön yüz, veritabanı ve fonksiyon geliştirme çalışmalarına katıldım."
+        }
+      }
+    },
+    {
+      "id": 1,
+      "link": "https://www.linkedin.com/posts/piri1513_gis-analysis-application-activity-7151178698883293184-YpnY",
+      "category": "pavement management",
+      "name": "Pavement Management System (UYS)",
+      "tag": "GIS and WEB",
+      "image": "/portfolio/images/gallery/projects/uys.png",
+      "projectInfo": {
+        "projectType": "Web Application",
+        "labels": [
+          "Front-End",
+          "DB Administrator",
+          "Back-End",
+          "Research"
+        ]
+      },
+      "duration": "3+ years",
+      "details": "General Directorate of Highways - The Pavement Management System (UYS) is a comprehensive solution designed to identify performance losses and develop cost-effective solutions over time, considering factors such as traffic, environmental conditions, and climate. This is achieved through future modeling after evaluating the current state of the roads. This project is built upon the foundation of the existing map-based Pavement Management System software, providing coverage for maintenance, repair, support, and development.",
+      "myDescription": "Besides being a GIS Specialist in the project, I also took part in front-end development from start to finish, additional back-end tasks, database administration, and extensive GIS analyses (such as co-kriging analysis, road buffer analyses, etc.).",
+      "translations": {
+        "tr": {
+          "details": "Karayolları Genel Müdürlüğü için geliştirilen Üstyapı Yönetim Sistemi; trafik, çevre ve iklim koşullarını dikkate alarak yol performans kayıplarını belirler ve maliyet etkin çözümler üretir. Mevcut durum değerlendirmesi sonrası gelecek modellemeleri yapar.",
+          "myDescription": "CBS uzmanlığının yanında uçtan uca ön yüz geliştirme, ek arka yüz görevleri, veritabanı yönetimi ve co-kriging ile yol tampon analizleri gibi kapsamlı CBS analizlerinde görev aldım."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "link": "https://www.linkedin.com/posts/piri1513_gis-analysis-application-activity-7151178698883293184-YpnY",
+      "category": "pavement management mobile",
+      "name": "Pavement Management System (UYS) mobile",
+      "tag": "GIS and WEB",
+      "image": "/portfolio/images/gallery/projects/uys-mobile.png",
+      "projectInfo": {
+        "projectType": "Web Application",
+        "labels": [
+          "Front-End",
+          "DB Administrator",
+          "Back-End",
+          "Research"
+        ]
+      },
+      "duration": "3+ years",
+      "details": "A GIS-based mobile-responsive web application within the Pavement Management System project, allowing users to perform tasks in the field. It is primarily designed for mobile use and works in sync with the user's location data.",
+      "myDescription": "Besides being a GIS Specialist in the project, I also took part in front-end development from start to finish, additional back-end tasks, database administration, and extensive GIS analyses (such as co-kriging analysis, road buffer analyses, etc.).",
+      "translations": {
+        "tr": {
+          "details": "Üstyapı Yönetim Sistemi kapsamında, saha çalışmalarına yönelik mobil uyumlu CBS web uygulamasıdır. Kullanıcının konum verisiyle senkron çalışır.",
+          "myDescription": "CBS uzmanlığına ek olarak ön yüz, arka yüz, veritabanı yönetimi ve kapsamlı CBS analizlerinde görev aldım."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "Airplane Manufacturing Inventory POC",
+      "category": "small projects",
+      "tag": "small projects",
+      "link": "https://github.com/srnahmet/airplaneManufacturingApplication",
+      "image": "/portfolio/images/gallery/projects/airplane-manufacturing-inventory.jpg",
+      "projectInfo": {
+        "labels": [
+          "Front-End",
+          "Back-End",
+          "DB Administrator"
+        ]
+      },
+      "details": "An inventory management system for airplane manufacturing. The application serves as a proof of concept (POC) and operates based on user-role functionality, following RESTful API standards.",
+      "myDescription": "I handled all the application development and met the requirements from start to finish. Despite being a project completed in a very short time, it includes multiple features and technologies. It involves various technologies such as Django, ReactJS, PostgreSQL, RESTful API, Swagger, JWT token, Docker, Server-Side Table structure, Role-Based User services, and more.",
+      "translations": {
+        "tr": {
+          "details": "Uçak üretimi için geliştirilmiş envanter yönetim sistemidir. Rol tabanlı işlevlere ve RESTful API standartlarına dayalı bir kavram kanıtı (POC) olarak tasarlanmıştır.",
+          "myDescription": "Uygulamayı gereksinimlerden başlayarak uçtan uca geliştirdim. Django, ReactJS, PostgreSQL, RESTful API, Swagger, JWT, Docker, sunucu taraflı tablo ve rol tabanlı kullanıcı servisleri kullandım."
+        }
+      }
+    },
+    {
+      "link": "https://www.linkedin.com/posts/piri1513_revolutionizing-solar-expansion-solsigns-activity-7120392190119342080-6PEh",
+      "id": 4,
+      "category": "geospatial application",
+      "name": "Geospatial Location Optimization Application",
+      "tag": "GIS and WEB",
+      "image": "/portfolio/images/gallery/projects/geospatial-location-opt.png",
+      "projectInfo": {
+        "projectType": "Map Application",
+        "labels": [
+          "Front-End",
+          "DB Administrator",
+          "Back-End",
+          "Research"
+        ]
+      },
+      "duration": "2 years",
+      "details": "A comprehensive GIS web application that conducts parcel-based site suitability analysis for solar power plants. Through this platform, land suitability for solar energy can be analyzed, providing objective, data-driven results that can be reported effectively.",
+      "myDescription": "I was involved in database management, core application functions, back-end service development, and end-to-end front-end development processes for the application platform.",
+      "translations": {
+        "tr": {
+          "details": "Güneş enerjisi santralleri için parsel bazlı yer uygunluk analizi yapan kapsamlı CBS web uygulamasıdır. Arazi uygunluğunu nesnel, veri odaklı sonuçlarla raporlamayı sağlar.",
+          "myDescription": "Veritabanı yönetimi, uygulamanın temel işlevleri, arka yüz servisleri ve uçtan uca ön yüz geliştirme süreçlerinde yer aldım."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "link": "https://www.linkedin.com/feed/update/urn:li:activity:7159085629358714880",
+      "category": "web application",
+      "name": "Eco Router",
+      "tag": "GIS and WEB",
+      "image": "/portfolio/images/gallery/projects/eco-router.png",
+      "projectInfo": {
+        "projectType": "Web Application",
+        "labels": [
+          "Front-End",
+          "Back-End",
+          "Research"
+        ]
+      },
+      "duration": "1 years",
+      "details": "Eco-Router is an intelligent navigation guide designed to help you find the most suitable route for your urban travels. This application, tailored for electric scooter and bicycle users, not only ensures a quick journey but also provides a delightful and safe riding experience.",
+      "myDescription": "I developed a mobile-compatible web application from scratch using back-end technologies, front-end and REST API services.",
+      "translations": {
+        "tr": {
+          "details": "Eco-Router, kent içi yolculuklar için uygun rotayı bulan akıllı bir navigasyon rehberidir. Elektrikli scooter ve bisiklet kullanıcılarına hızlı, keyifli ve güvenli sürüş deneyimi sunar.",
+          "myDescription": "Arka yüz teknolojileri, ön yüz ve REST API servislerini kullanarak mobil uyumlu web uygulamasını sıfırdan geliştirdim."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "category": "energy information system",
+      "name": "KBB Energy Information System",
+      "tag": "GIS and WEB",
+      "image": "/portfolio/images/gallery/projects/enbis.png",
+      "projectInfo": {
+        "projectType": "Web Application",
+        "labels": [
+          "Front-End",
+          "DB Administrator",
+          "Back-End",
+          "Tester"
+        ]
+      },
+      "duration": "2+ years",
+      "link": "https://www.instagram.com/p/CQ_RrStNeyA/?utm_source=ig_web_copy_link",
+      "details": "The Energy Information System (Enbis) product of Kocaeli Metropolitan Municipality offers innovative and advanced solutions for storing, querying, and managing location-based inventory data, among many other features.",
+      "myDescription": "In Phase 1, I handled database administration and software testing (using Selenium). In Phase 2, I was involved in back-end development, front-end development, integration with the Piri1513 WebGIS product (WebGIS Map Editor Application).",
+      "translations": {
+        "tr": {
+          "details": "Kocaeli Büyükşehir Belediyesi Enerji Bilgi Sistemi; konum tabanlı envanter verisini depolama, sorgulama ve yönetme gibi pek çok işlev için yenilikçi çözümler sunar.",
+          "myDescription": "İlk fazda veritabanı yönetimi ve Selenium ile test yaptım. İkinci fazda arka yüz, ön yüz ve Piri1513 WebGIS ürün entegrasyonunda görev aldım."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "category": "GIS Application and Infrastructure Developments",
+      "name": "GIS Application and Infrastructure Developments (Turkish Republic of Northern Cyprus Ministry of Interior's Land Registry and Cadastre Department)",
+      "tag": "GIS and WEB",
+      "image": "/portfolio/images/gallery/projects/parcel-inq.png",
+      "projectInfo": {
+        "projectType": "Web Application",
+        "labels": [
+          "Front-End",
+          "DB Administrator"
+        ]
+      },
+      "duration": "2 years",
+      "details": "The project for the creation and development of the GIS platform for the Land Registry and Cadastre Department of the Ministry of Interior of the Turkish Republic of Northern Cyprus.",
+      "myDescription": "I worked on front-end development, application integration between different web applications, database management and architecture, as well as GIS infrastructure improvements.",
+      "translations": {
+        "tr": {
+          "details": "Kuzey Kıbrıs Türk Cumhuriyeti İçişleri Bakanlığı Tapu ve Kadastro Dairesi için CBS platformunun oluşturulması ve geliştirilmesi projesidir.",
+          "myDescription": "Ön yüz geliştirme, farklı web uygulamalarının entegrasyonu, veritabanı yönetimi ve mimarisi ile CBS altyapısı iyileştirmelerinde çalıştım."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "category": "user management",
+      "name": "User Management System",
+      "tag": "GIS and WEB",
+      "image": "/portfolio/images/gallery/projects/um.png",
+      "projectInfo": {
+        "projectType": "Web Application",
+        "labels": [
+          "Front-End",
+          "DB Administrator"
+        ]
+      },
+      "duration": "4+ years",
+      "details": "A user management system web application where users are associated with roles and groups, enabling user management, and handling user profiles and additional information.",
+      "myDescription": "I worked on database management and front-end development. It was my first official front-end project.",
+      "translations": {
+        "tr": {
+          "details": "Kullanıcıların rol ve gruplarla ilişkilendirildiği; kullanıcı, profil ve ek bilgi yönetimini sağlayan web uygulamasıdır.",
+          "myDescription": "Veritabanı yönetimi ve ön yüz geliştirmede görev aldım. İlk resmî ön yüz projemdi."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "category": "web application",
+      "name": "KBB TUBS",
+      "tag": "GIS and WEB",
+      "image": "/portfolio/images/gallery/projects/tubs.png",
+      "projectInfo": {
+        "projectType": "Web Application",
+        "labels": [
+          "Front-End",
+          "DB Administrator",
+          "Back-End"
+        ]
+      },
+      "duration": "3 months",
+      "details": "A GIS-based web application that dynamically analyzes and ensures the accuracy of bus stops and road routes affiliated with the municipal institution.",
+      "myDescription": "I was involved in map service developments (Front-End) as well as data update/record synchronization and Django (Back-End) development.",
+      "translations": {
+        "tr": {
+          "details": "Belediyeye bağlı otobüs durakları ve yol güzergâhlarının doğruluğunu dinamik olarak analiz eden CBS tabanlı web uygulamasıdır.",
+          "myDescription": "Harita servisi geliştirmeleri, veri güncelleme/kayıt senkronizasyonu ve Django arka yüz geliştirmede görev aldım."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "category": "web application",
+      "name": "Custom WebGIS Products",
+      "tag": "GIS and WEB",
+      "image": "/portfolio/images/gallery/projects/webgis.png",
+      "projectInfo": {
+        "projectType": "Web Application",
+        "labels": [
+          "Front-End",
+          "DB Administrator",
+          "Back-End",
+          "Tester"
+        ]
+      },
+      "duration": "4+ years",
+      "details": "Web products in the GIS field designed for various purposes and features (e.g., editor, catalog, viewer). These platforms enable CRUD operations on GIS data via maps or tables, spatial and tabular queries, data filtering and querying, GIS server configurations, map services (such as ArcGIS REST and OGC services), WMTS caching, map layer creation/editing, and much more.",
+      "myDescription": "While primarily working on improvements to existing projects, I extensively utilized my engineering skills in GIS. Additionally, I contributed to back-end, front-end, database management, and testing. I developed new features, tools, and capabilities for the platforms.",
+      "translations": {
+        "tr": {
+          "details": "Farklı amaç ve özelliklere sahip CBS web ürünleridir: editör, katalog ve görüntüleyici gibi araçlar; harita veya tablo üzerinden CBS verisinde CRUD işlemleri, mekânsal ve öznitelik sorguları, sunucu ayarları, harita servisleri, WMTS önbelleği ve katman yönetimi sağlar.",
+          "myDescription": "Mevcut projeleri iyileştirmenin yanında arka yüz, ön yüz, veritabanı yönetimi ve test süreçlerine katkı verdim; platformlara yeni yetenekler, araçlar ve özellikler ekledim."
+        }
+      }
+    },
+    {
+      "id": 11,
+      "link": "https://tez.yok.gov.tr/UlusalTezMerkezi/",
+      "category": "academic",
+      "name": "Road Network Restrictions on Electric Scooter Use Python Based Evaluation and Web Based Presentation: Izmit Example (Ref No : 892853)",
+      "tag": "Academic",
+      "image": "/portfolio/images/gallery/projects/electric-scooters-mobile.png",
+      "projectInfo": {
+        "projectType": "Research",
+        "labels": [
+          "Master's Thesis"
+        ]
+      },
+      "publicationDetails": {
+        "date": "Jan 2024",
+        "journal": "International Journal of Engineering and Geosciences"
+      },
+      "duration": "2 years",
+      "myDescription": "I conducted a master's thesis study on identifying the most suitable routes for electric scooters. The research explored how different combinations of shortest path factors yield varying results, how these factors are incorporated into shortest path networks, the algorithms and techniques used, and how these findings can be applied within a mobile-responsive web application. Thesis Ref No: 892853",
+      "translations": {
+        "tr": {
+          "myDescription": "Elektrikli scooterlar için en uygun rotaları belirlemeye yönelik yüksek lisans tezini yürüttüm. Araştırmada kısa yol faktörlerinin farklı kombinasyonlarını, ağlara katılımlarını, algoritmaları ve bulguların mobil uyumlu web uygulamasına aktarımını inceledim. Tez No: 892853."
+        }
+      }
+    },
+    {
+      "id": 12,
+      "link": "https://dergipark.org.tr/en/pub/ijeg/issue/82506/1261677",
+      "category": "academic",
+      "name": "Python-based evaluation of road network constraints for electric scooters and bicycles: Izmit Example",
+      "tag": "Academic",
+      "image": "/portfolio/images/gallery/projects/electric-scooter-network.png",
+      "projectInfo": {
+        "projectType": "Research",
+        "labels": [
+          "Academic Article"
+        ]
+      },
+      "publicationDetails": {
+        "date": "Jan 2024",
+        "journal": "International Journal of Engineering and Geosciences"
+      },
+      "duration": "2 years",
+      "myDescription": "I authored an academic article as part of a master's thesis on identifying the most suitable routes for electric scooters. The study focused on how different combinations of shortest path factors yield varying results, how these factors contribute to the formation of shortest path networks, and the algorithms and techniques involved in shortest path analysis.",
+      "translations": {
+        "tr": {
+          "myDescription": "Elektrikli scooterlar için en uygun rotaları belirlemeye yönelik yüksek lisans tezi kapsamında akademik makale yazdım. Çalışma, kısa yol faktörlerinin kombinasyonlarını, ağ oluşumuna katkılarını ve analizde kullanılan algoritmaları ele alır."
+        }
+      }
+    },
+    {
+      "id": 13,
+      "link": "https://dergipark.org.tr/tr/pub/hkmojjd/issue/64472/943699",
+      "category": "academic",
+      "name": "Determination of the Most Appropriate Wind Power Plant Locations with Geographical Information Systems: The Case of Kocaeli Province",
+      "tag": "Academic",
+      "image": "/portfolio/images/gallery/projects/wind-power-plants.png",
+      "projectInfo": {
+        "projectType": "Research",
+        "labels": [
+          "Licence Thesis and Academic Article"
+        ]
+      },
+      "publicationDetails": {
+        "link": "https://dergipark.org.tr/tr/pub/hkmojjd/issue/64472/943699",
+        "journal": "Jeodezi ve Jeoinformasyon Dergisi"
+      },
+      "duration": "1 year",
+      "myDescription": "I conducted comprehensive thesis research on determining the most suitable locations for wind power plants. Additionally, I published a paper on this topic.",
+      "translations": {
+        "tr": {
+          "myDescription": "Rüzgâr enerji santralleri için en uygun yerlerin belirlenmesine yönelik kapsamlı tez araştırması yürüttüm ve bu konuda makale yayımladım."
+        }
+      }
+    },
+    {
+      "id": 14,
+      "link": "https://www.researchgate.net/publication/353846378_UZAKTAN_ALGILAMA_TEKNIKLERI_ILE_ORMAN_YANGINI_ZAMANSAL_DEGISIM_ANALIZI_HATAY-SAMANDAG_ORNEGI_ANALYSIS_OF_FOREST_FIRE_TEMPORAL_CHANGE_THROUGH_REMOTE_SENSING_TECHNIQUES_THE_CASE_OF_HATAY-SAMANDAG",
+      "category": "academic",
+      "name": "Analysis of forest fire temporal change through remote sensing techniques: The Case of Hatay-Samandag",
+      "tag": "Academic",
+      "image": "/portfolio/images/gallery/projects/forest-fire.png",
+      "projectInfo": {
+        "projectType": "Research",
+        "labels": [
+          "Academic Research"
+        ]
+      },
+      "publicationDetails": {
+        "journal": "ResearchGate"
+      },
+      "duration": "2 months",
+      "myDescription": "I conducted a remote sensing study on the damage caused by forest fires and performed analyses on it. I published this work in a paper.",
+      "translations": {
+        "tr": {
+          "myDescription": "Orman yangınlarının neden olduğu hasar üzerine uzaktan algılama çalışması ve analizler yaptım; çalışmayı makale olarak yayımladım."
+        }
+      }
+    },
+    {
+      "id": 15,
+      "name": "Earthquake Story Map POC",
+      "link": "https://srnahmet.github.io/storyMapPOC/",
+      "category": "small projects",
+      "tag": "small projects",
+      "image": "/portfolio/images/gallery/projects/earthquake-storymappoc.png",
+      "projectInfo": {
+        "labels": [
+          "Front-End"
+        ]
+      },
+      "myDescription": "I created a small POC project on earthquake analysis. In this small project, I first provided information about earthquakes worldwide, then focused on earthquakes in Turkey within a specific date range and fault lines, followed by details on the '2023 Turkey February 6 Earthquakes,' and finally presented the impact and consequences of these earthquakes through an interactive story map.",
+      "translations": {
+        "tr": {
+          "myDescription": "Deprem analizi üzerine küçük bir POC geliştirdim. Dünya ve Türkiye depremleri, fay hatları, 6 Şubat 2023 depremleri ile etkilerini etkileşimli bir hikâye haritasında sundum."
+        }
+      }
+    },
+    {
+      "id": 16,
+      "name": "My Tour Router Application POC",
+      "link": "https://srnahmet.github.io/myTourRouterPOC/",
+      "category": "small projects",
+      "tag": "small projects",
+      "image": "/portfolio/images/gallery/projects/tour-router-poc.png",
+      "projectInfo": {
+        "labels": [
+          "Front-End",
+          "Back-End",
+          "DB Administrator"
+        ]
+      },
+      "myDescription": "I developed a tour planning mobile application by finding a real-world example related to a comprehensive traveling salesman problem. Although I also built the back-end and database, only the front-end is showcased as a POC in the version I released.",
+      "translations": {
+        "tr": {
+          "myDescription": "Kapsamlı bir gezgin satıcı problemi için gerçek dünya örneği bularak tur planlama mobil uygulaması geliştirdim. Arka yüz ve veritabanını da geliştirdim; yayımlanan POC sürümünde ön yüz gösterilmektedir."
+        }
+      }
+    },
+    {
+      "id": 17,
+      "name": "Project Module T",
+      "link": "https://srnahmet.github.io/projectModuleT/",
+      "category": "small projects",
+      "tag": "small projects",
+      "image": "/portfolio/images/gallery/projects/project-module-t.png",
+      "projectInfo": {
+        "labels": [
+          "Front-End"
+        ]
+      },
+      "myDescription": "A small project about surveying.",
+      "translations": {
+        "tr": {
+          "myDescription": "Haritacılık üzerine geliştirilmiş küçük ölçekli bir projedir."
+        }
+      }
+    },
+    {
+      "id": 18,
+      "name": "Real-Time Flight Locations",
+      "link": "https://www.linkedin.com/posts/srnahmet1998_python-api-postgis-activity-6872268212143169536-Dp4a/",
+      "category": "small projects",
+      "tag": "small projects",
+      "image": "/portfolio/images/gallery/projects/real-time-fligth.png",
+      "projectInfo": {
+        "labels": [
+          "Back-End",
+          "DB Administrator"
+        ]
+      },
+      "myDescription": "I published the aircraft locations in real-time on a map server during my early days in the professional software industry.",
+      "translations": {
+        "tr": {
+          "myDescription": "Profesyonel yazılım kariyerimin ilk döneminde uçak konumlarını gerçek zamanlı olarak harita sunucusunda yayımladım."
+        }
+      }
+    },
+    {
+      "id": 19,
+      "name": "Weather Information",
+      "link": "https://www.linkedin.com/posts/srnahmet1998_python-data-project-activity-6856963872100757504-1bUz/",
+      "category": "small projects",
+      "tag": "small projects",
+      "image": "/portfolio/images/gallery/projects/weather-information.png",
+      "projectInfo": {
+        "labels": [
+          "Back-End",
+          "DB Administrator"
+        ]
+      },
+      "myDescription": "I displayed real-time, province-based weather data on my map server during my early days in the professional software industry.",
+      "translations": {
+        "tr": {
+          "myDescription": "Profesyonel yazılım kariyerimin ilk döneminde il bazlı anlık hava durumu verisini harita sunucumda gösterdim."
+        }
+      }
+    },
+    {
+      "id": 20,
+      "name": "Maks (Spatial Address Registration System) Integrations",
+      "category": "GIS and WEB",
+      "tag": "GIS and WEB",
+      "image": "/portfolio/images/gallery/projects/maks-integrations.png",
+      "projectInfo": {
+        "labels": [
+          "Back-End",
+          "DB Administrator"
+        ]
+      },
+      "duration": "2+ years",
+      "details": "A system used in Turkey to manage address information by associating it with geographic data. This system ensures that addresses in Turkey are accurately matched with geographic coordinates and helps standardize addresses in a digital environment. Spatial address registration plays a crucial role in the provision of public services, disaster and emergency management, logistics and transportation planning, urban planning, and population management.",
+      "myDescription": "I worked on database tasks and improvements for data integration through the MAKS system. I was involved in complex processes and setups, such as changing services.",
+      "translations": {
+        "tr": {
+          "details": "Türkiye’de adres bilgisini coğrafi veriyle ilişkilendirerek yönetmek için kullanılan sistemdir. Adresleri coğrafi koordinatlarla eşleştirir, standardizasyon sağlar ve kamu hizmetleri, afet yönetimi, lojistik, ulaşım, şehir planlama ile nüfus yönetiminde önemli rol oynar.",
+          "myDescription": "MAKS sistemi üzerinden veri entegrasyonu için veritabanı görevleri ve iyileştirmeler yaptım. Servis değişiklikleri gibi karmaşık süreç ve kurulumlarda görev aldım."
+        }
+      }
+    },
+    {
+      "id": 21,
+      "name": "A Linkedin Article about Traveling Salesman Problem",
+      "category": "academic",
+      "tag": "Academic",
+      "link": "https://www.linkedin.com/pulse/optimizasyonun-g%C3%BCc%C3%BC-traveling-salesman-problem-ve-cbs-ahmet-%C5%9Firin-xtmzf/?trackingId=LV9NmhgZQdOYiuAkFFaheg%3D%3D",
+      "image": "/portfolio/images/gallery/projects/traveling-salesman-academic.png",
+      "projectInfo": {
+        "labels": [
+          "Research"
+        ]
+      },
+      "myDescription": "An Linkedin article about Traveling Salesman Problem",
+      "translations": {
+        "tr": {
+          "myDescription": "Gezgin Satıcı Problemi ve CBS hakkında bir LinkedIn makalesidir."
+        }
+      }
+    },
+    {
+      "id": 22,
+      "name": "GIS and AI Integration Prototype",
+      "link": "https://srnahmet.github.io/dynamicMapWAi/",
+      "category": "small projects",
+      "tag": "small projects",
+      "image": "/portfolio/images/gallery/projects/gis-and-ai-integration-prototype.jpg",
+      "projectInfo": {
+        "labels": [
+          "Front-End",
+          "Back-End",
+          "DB Administrator",
+          "AI",
+          "Research"
+        ]
+      },
+      "myDescription": "This prototype was developed to explore AI integration into GIS applications. Thanks to its mobile-friendly interface, users can use the SearchAddress tool to search addresses via the classic Nominatim API or ask questions in natural language to get AI suggestions; for example, asking “What is the best museum to visit in Istanbul?” produces a recommendation, which is then mapped via Nominatim. The ChatExplore tool interacts directly with a PostgreSQL/PostGIS database; AI is pre-informed about tables and columns and translates user queries into SQL, executed on the backend, with results visualized on maps, tables, and charts. Generated SQL queries can also be inspected in the interface. The project uses ReactJS and OpenLayers for frontend, Python/Flask for backend, DeepSeek API for AI, Nominatim for address resolution, and OSM-based datasets. A demo version running without a backend is also shared on GitHub, allowing users to explore the concept and interface.",
+      "details": "A Small Prototype on GIS and AI Integration. This prototype explores how AI can be integrated into GIS applications. On a mobile-friendly interface, users can search addresses or get recommendations through natural language queries. Database data can also be queried via AI-generated SQL and visualized on maps and charts. The project is purely experimental and open to further development.",
+      "translations": {
+        "tr": {
+          "details": "CBS ve yapay zekâ entegrasyonunu inceleyen küçük bir prototiptir. Mobil uyumlu arayüzde kullanıcılar adres arayabilir, doğal dille öneri alabilir; veritabanı verilerini yapay zekâ tarafından üretilen SQL ile sorgulayıp harita, tablo ve grafiklerde görüntüleyebilir. Deneysel bir çalışmadır.",
+          "myDescription": "Bu prototip CBS uygulamalarında yapay zekâ entegrasyonunu araştırmak için geliştirildi. SearchAddress aracı Nominatim API ile adres arar veya doğal dil sorularına yapay zekâ önerileri sunar. ChatExplore, PostgreSQL/PostGIS veritabanıyla çalışır; yapay zekâ sorguları SQL’e dönüştürür, sonuçlar arayüzde görselleştirilir. ReactJS, OpenLayers, Python/Flask, DeepSeek API, Nominatim ve OSM tabanlı veri kümeleri kullanıldı."
+        }
+      }
+    }
+  ]
+}
