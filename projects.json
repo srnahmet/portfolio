@@ -2,6 +2,21 @@
   "version": 1,
   "projects": [
     {
+      "id": "reach",
+      "name": "Reach — Accessibility Prototype",
+      "tag": "GIS and WEB",
+      "details": "An interactive prototype that compares how much of the road network can be reached within a chosen driving time in Istanbul and Ankara. It visualizes road closures and detours on a 2D map and offers a rotating 3D view of terrain or additional travel time. Istanbul also supports hourly traffic scenarios. Routing runs locally in the browser.",
+      "link": "https://srnahmet.github.io/reach/",
+      "githubUrl": "https://github.com/srnahmet/reach",
+      "image": "https://raw.githubusercontent.com/srnahmet/portfolio/refs/heads/codex/project-catalog/covers/reach.svg",
+      "translations": {
+        "tr": {
+          "name": "Reach — Ulaşım Erişilebilirliği Prototipi",
+          "details": "İstanbul ve Ankara’da belirli bir sürüş süresi içinde yol ağının ne kadarına ulaşılabildiğini karşılaştıran etkileşimli bir prototip. Yol kapanışlarını ve alternatif güzergâhları 2B haritada, araziyi veya ek sürüş süresini döndürülebilen 3B görünümde gösterir. İstanbul’da saatlik trafik senaryoları da karşılaştırılabilir. Rota hesaplamaları tarayıcıda yapılır."
+        }
+      }
+    },
+    {
       "id": "kosto",
       "name": "Kösto",
       "tag": "GitHub",
