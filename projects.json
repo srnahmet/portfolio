@@ -2,6 +2,21 @@
   "version": 1,
   "projects": [
     {
+      "id": "shift",
+      "name": "Shift — Courier Route Optimization",
+      "tag": "GIS and WEB",
+      "details": "An interactive simulation that compares three delivery plans on Ankara’s street network: the original stop order, the shortest route by distance, and a route optimized for simulated traffic. A synchronized replay and 2D and 3D maps show why a courier can drive farther and still finish sooner. The demo evaluates 720 stop orders in the browser.",
+      "link": "https://srnahmet.github.io/shift/",
+      "githubUrl": "https://github.com/srnahmet/shift",
+      "image": "https://raw.githubusercontent.com/srnahmet/portfolio/refs/heads/codex/project-catalog/covers/shift.jpg",
+      "translations": {
+        "tr": {
+          "name": "Shift — Kurye Rota Optimizasyonu",
+          "details": "Ankara yol ağında üç teslimat planını karşılaştıran etkileşimli bir simülasyon: başlangıçtaki durak sırası, mesafe açısından en kısa rota ve simüle edilen trafiğe göre optimize edilmiş rota. Eşzamanlı oynatma ve 2B/3B haritalar, daha uzun bir rotanın neden daha erken bitebildiğini gösteriyor. Demo, 720 durak sırasını tarayıcıda değerlendiriyor."
+        }
+      }
+    },
+    {
       "id": "reach",
       "name": "Reach — Accessibility Prototype",
       "tag": "GIS and WEB",
